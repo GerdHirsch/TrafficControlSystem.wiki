@@ -13,7 +13,8 @@ Two policies are provided for the ObserverPolicy:
 * The ListenerMultiple policy manages a list of listeners either as native pointer SensorListener* or as std::weak_ptr\<SensorListener\>.   
 The type is passed to the policy as a template argument.
 
-Sensor inherits from its template parameter ObserverPolicy: `template<class ObserverPolicy> class Sensor:public ObserverPolicy {..}`.   
+Sensor inherits from its template parameter ObserverPolicy:    
+`template<class ObserverPolicy> class Sensor:public ObserverPolicy {..}`.   
 With this technique, the interface of the sensor is extended by the interface of the ObserverPolicy and is available to the clients.
 
 An ObserverPolicy must meet two conditions: a default constructor and an accessible (`protected`) `fireTrigger(unsigned long timestamp) `method. 
