@@ -21,4 +21,5 @@ An ObserverPolicy must meet two conditions: a default constructor and an accessi
 ![Observer Pattern and Policy Based Design](https://github.com/GerdHirsch/TrafficControlSystem/blob/master/Sensor/Model/SensorClassDiagram.png)
 
 Examples can be found in [main.cpp](https://github.com/GerdHirsch/TrafficControlSystem/blob/master/Sensor/main.cpp) in `demoSingleRawPointer()`, in `demoMultipleRawPointer()` and in `demoMultipleSmartPointer()`.    
-The Implementations can be found in `Sensor.h` and in `ListenerSingleRawPointer.h` and in `ListenerMultiple.h`
+The Implementations can be found in [include/Sensor](https://github.com/GerdHirsch/TrafficControlSystem/tree/master/Sensor/include/Sensor)
+`Sensor.h` and in `ListenerSingleRawPointer.h` and in `ListenerMultiple.h`
