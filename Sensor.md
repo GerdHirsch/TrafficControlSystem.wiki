@@ -2,7 +2,7 @@
 Is a Header only Library.
 
 This component simulates a sensor that communicates with a Hardware Sensor. 
-To simulate the Hardware Event just call `externalTrigger()`.   
+To simulate the Hardware Event just call `externalSignal()`.   
    
 The communication with the sensor is based on the Observer Pattern.   
 The Observer is called SensorListener in reference to the java API.
