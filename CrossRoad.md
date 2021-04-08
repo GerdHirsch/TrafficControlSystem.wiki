@@ -3,7 +3,8 @@ this Library simulates a third party component to be buyed in the context of the
 ## Tests
 can be found in [CrossRoadCute](https://github.com/GerdHirsch/TrafficControlSystem/tree/master/CrossRoadCUTE)
 ## Contract
-The CrossRoad requires three objects with the depicted Interface and Contract below:
+
+The CrossRoad requires a Timer object and three TrafficLight objects with the depicted Interface and Contract below:
 
 ![CrossRoad Class Diagram](https://github.com/GerdHirsch/TrafficControlSystem/blob/master/CrossRoadLib/Model/CrossRoadClassDiagram.png)
 
