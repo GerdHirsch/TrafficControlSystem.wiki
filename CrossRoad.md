@@ -8,6 +8,11 @@ The CrossRoad requires a Timer object and three TrafficLight objects with the de
 
 ![CrossRoad Class Diagram](https://github.com/GerdHirsch/TrafficControlSystem/blob/master/CrossRoadLib/Model/CrossRoadClassDiagram.png)
 
+## CrossRoad Behaviour
 The behavior of the crossroad is shown in the CrossRoadStateMachine diagram below:
 
 ![CrossRoadStateMachine](https://github.com/GerdHirsch/TrafficControlSystem/blob/master/CrossRoadLib/Model/CrossRoadStateMachine.png)
+## Timing
+An example Timing Diagram is shown below:
+
+![CrossRoadTimingDiagram](https://github.com/GerdHirsch/TrafficControlSystem/blob/master/CrossRoadLib/Model/CrossRoadTiming.png)
