@@ -1,5 +1,6 @@
 # Purpose
 this Library simulates a third party component to be buyed in the context of the make or buy decision.
+to download the EA model for this library choose Model.*.xmi right click on raw->save link as.. and import the xmi file into EA
 ## Tests
 can be found in [CrossRoadCute](https://github.com/GerdHirsch/TrafficControlSystem/tree/master/CrossRoadCUTE)
 ## Contract
