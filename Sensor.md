@@ -1,15 +1,15 @@
-# Sensor
-Is a Header only Library.   
-This Library simulates a third party component to be buyed in the context of the make or buy decision.
+# Purpose
+Sensor is a Header only Library.   
+It simulates a third party component to be buyed in the context of the make or buy decision.
 
-This component simulates a sensor that communicates with a Hardware Sensor. 
+This component simulates a sensor that communicates with a Hardware Sensor.  
 To simulate the Hardware Event just call `externalSignal()`.   
 ## Observer Pattern 
 The communication with the sensor is based on the Observer Pattern.   
 The Observer is called SensorListener in reference to the java API.
 ## Policy Based Design
 The management of the observers is based on "Policy Based Design" according to Alexandrescu, a static variant of the strategy pattern.  
-Sensor inherits from its template parameter ObserverPolicy:    
+Sensor inherits in this design from its template parameter ObserverPolicy:    
 `template<class ObserverPolicy> class Sensor:public ObserverPolicy {..}`.   
 With this technique, the interface of the sensor is extended by the interface of the ObserverPolicy and is available to the clients.
   
