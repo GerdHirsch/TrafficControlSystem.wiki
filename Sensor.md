@@ -1,6 +1,8 @@
 # Purpose
 Sensor is a Header only Library.   
-It simulates a third party component to be buyed in the context of the make or buy decision.
+It simulates a third party component to be buyed in the context of the make or buy decision.   
+right click and save link as...: [download model](https://github.com/GerdHirsch/TrafficControlSystem/raw/master/Sensor/Model/Sensor.xml)
+to be imported in Enterprise Architect.
 
 This component simulates a sensor that communicates with a Hardware Sensor.  
 To simulate the Hardware Event just call `externalSignal()`.   
